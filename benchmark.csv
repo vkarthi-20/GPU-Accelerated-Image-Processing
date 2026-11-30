@@ -1,0 +1,4 @@
+Algorithm,CPU_Time_ms,GPU_Time_ms,Speedup,GPU Improvement (%)
+Grayscale,0.6224363399996946,0.0,inf,100.0
+Gaussian Blur,4.884194100000059,0.0,inf,100.0
+Sobel,16.065712320000785,0.0,inf,100.0
